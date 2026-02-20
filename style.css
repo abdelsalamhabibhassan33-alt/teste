@@ -1,0 +1,438 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #1f4a83;
+}
+
+header {
+    color: #fff;
+    width: 90%;
+    margin: auto;
+    max-width: 1200px;
+
+}
+.welcome h1{
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    margin-top: 80px;
+    margin-left: 10px;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    list-style: none;
+    float: right;
+    margin-right: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+ul li a{
+    list-style-type:none;
+    text-decoration:none;
+    color:#000;
+}
+ul li a:hover{
+    color:#4CAF50;
+    transition: all 0.5s ease;
+}
+.cnt{
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 45px;
+    margin-left: 11%;
+}
+.cnt1 span{
+    color: #28a745;
+}
+.cnt img{
+    width: 250px;
+    height: 250px;
+    border-radius: 45%;
+    margin-right: 20px;
+}
+.cnt1{
+
+    margin-left: 10%;
+    display: flex;
+    flex-direction: column;
+    margin-top: -50px;
+}
+.cnt1 h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+}
+.cnt1 p{
+    font-size: 18px;
+    margin-bottom: 15px;
+    margin-left: 5px;
+}
+.cnt1 a{
+    padding: 15px;
+    width: 150px;
+    background: #28a745;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 12px;
+    text-align: center;
+    
+}
+#about{
+    margin-top: 90px;
+    background: #f4f4f4;
+    text-align: center;
+    width: 100%;
+}
+#about h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+#about h3{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+#about p{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 auto;
+    font-family: 'Times New Roman', Times, serif;
+}
+#about span{
+    font-weight: bold;
+    color: #28a745;
+}
+#skills{
+    margin-top: 90px;
+    text-align: center;
+    width: 100%;
+}
+#skills h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.skill-card {
+    background: #f4f4f4;
+    padding: 1rem;
+    border-radius: 5px;
+}
+.projects_h{
+    text-align: center;
+    margin-top: 90px;
+    font-weight: bold;
+    font-size: 20px;
+}
+#projects{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:space-between;
+    padding: 100px;
+   
+}
+.project1 {
+
+    background-color: #ddd;
+    padding: 20px;
+    width: 300px;
+    height: auto;
+    text-align: center;
+    border-radius: 10px;
+}
+.project2 {
+
+    background-color: #ddd;
+    padding: 20px;
+    width: 300px;
+    height: auto;
+    text-align: center;
+      border-radius: 10px;
+}
+.project3 {
+
+    background-color: #ddd;
+    padding: 20px;
+    width: 300px;
+    height: auto;
+    text-align: center;
+      border-radius: 10px;
+}
+#projects p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+#projects p span{
+    font-weight: bold;
+    color: #4CAF50;
+}
+#projects img{
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+#projects a{
+    background-color: #28a745;
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    transform: scale(1.2s);
+}
+#projects a:hover{
+    background-color: #218838;
+    transition: all 0.5s ease;
+}
+
+
+.btn {
+    background: #28a745;
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    transform: scale(1.2s);
+}
+.btn:hover {
+    background: #218838;
+    transition: all 0.3s ease;
+}
+#calculator{
+    text-align: center;
+    margin-top: 90px;
+    font-weight: bold;
+    font-size: 20px;
+}
+#gpaForm{
+    background-color: blanchedalmond;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    margin: 0 auto;
+    height: 300px;
+}
+#gpaForm label{
+    margin-bottom: 10px;
+}
+#gpaForm input{
+
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 30%;
+    width: 50px;
+    height: 100px;
+}
+    #gpaForm button{
+    background-color: #28a745;
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transform: scale(1.2);
+}
+#gpaForm button:hover{
+    background-color: #218838;
+    transition: all 0.5s ease;
+}
+  #calculator p{
+    font-family: 'Times New Roman', Times, serif;
+
+  }
+ table {
+            border-collapse: collapse;
+            width: 300px;
+            background-color: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-top: -25%;
+            margin-left: 40px;
+            
+        }
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:hover {
+            background-color: #4CAF50;
+        }
+        caption {
+            font-size: 20px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        #contact{
+            margin-top: 90px;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+.cv{
+    text-align: left;
+    margin-top: 2%;
+    font-weight: bold;
+    font-size: 20px;
+    margin-left:20px;
+}
+.contact_us{
+    background-color: #f4f4f4;
+    width: 500px;
+    height: 450px;
+    margin: 0 auto;
+    margin-top: 50px;
+    text-align: center;
+    border-radius: 12px;
+}
+.contact_us input{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    width: 80%;
+    padding: 10px;
+    border-radius: 5px;
+    margin-left: 25px;
+}
+.contact_us button{
+    background-color: #28a745;
+    color: #fff;
+    padding: 10px 45px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transform: scale(1.2);
+    margin-top: 30px;
+} 
+.contact_us button:hover{
+    background-color: #218838;
+    transition: all 1.0s ease;
+    transform: translateY(4px);
+}
+.menu ul {
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    list-style: none;
+    float: right;
+    margin-right: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+.menu a:hover {
+    color: #4CAF50;
+    transition: all 0.5s ease;
+}
+@media (max-width: 600px){
+    nav{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    #projects{
+        width: 100%;
+        font-size: 1rem;
+    }
+    }
+
+
+@media (max-width: 768px) {
+    /* 1. Make Nav visible and centered on phone */
+    nav {
+        display: block; 
+        width: 100%;
+        text-align: center;
+    }
+    
+    nav ul {
+        float: none; /* Removes the float that pushes it right */
+        margin-right: 0;
+        padding: 0;
+        flex-direction: column; /* Stacks links vertically */
+        align-items: center;
+        gap: 10px;
+    }
+
+    /* 2. Center the Hero Section (Name and Image) */
+    .cnt {
+        flex-direction: column; /* Puts image below/above text */
+        margin-left: 0; /* Removes that 11% offset */
+        text-align: center;
+        width: 100%;
+    }
+
+    .cnt img {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .cnt1 {
+        margin-left: 0;
+        margin-top: 10px;
+        align-items: center;
+    }
+
+    /* 3. Adjust Projects for mobile */
+    #projects {
+        flex-direction: column;
+        padding: 2px;
+        gap: 10px;
+    }
+
+    .project1, .project2, .project3 {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    /* 4. Center the GPA table on mobile */
+    table {
+        margin: 20px auto;
+        float: none;
+    }
+    
+    /* Hide the extra menu since nav is now working */
+    .menu {
+        display: none;
+
+    }
+    #contact{
+        flex-direction: column;
+        text-align: center;
+
+    }
+    .contact_us{
+        padding: 2px;
+        width: 90%;
+        margin: 20px auto;
+        gap: 10px;
+    }
+    .contact_us textarea {
+        width: 80%;
+        height: 100%;
+        padding: 10px;
+        border-radius: 5px;
+    }
+    .cv a{
+        margin-left: 18%;
+    }
+}
